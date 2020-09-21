@@ -1,6 +1,26 @@
-# Before using API
+# Steps
+### 1. Get OAuth 2 Application credentials
+### 2. Integrate with the following API collection:
+*Postman:* https://documenter.getpostman.com/view/11835486/T1LJjTqj
+
+*Environments:* 
+- Production: `https://survey-api.nimblehq.co/`
+- Staging: `https://nimble-survey-web-staging.herokuapp.com/`
+
+*Authentication*:
+- Use the credentials from step 1 to create a new account using Sign up endpoint
+- All the authentication endpoints require OAuth 2 Application credentials
+
+### 3. GraphQL (optional)
+*Environments:* 
+- Production: `https://survey-api.nimblehq.co/graphql`
+- Staging: `https://nimble-survey-web-staging.herokuapp.com/graphql`
+
+_Use the token from OAuth 2 API for authentication_
+
+# Details
 ## OAuth Application
-You need an OAuth Application credential before using the API.
+You need an OAuth Application credentials before using the API.
 To get it, you can:
 - Ask the manager
 - Create it by yourself
@@ -37,4 +57,4 @@ My recommendation is [Altair GraphQL Client](https://altair.sirmuel.design/)
 
 The GraphQL endpoint: `{base-url}/graphql` with `{base-url}` is the corresponding URL of the current environment, you can find it in Postman
 
-_Don't forget to add Authorization header with the Bearer access token before using_
+_Don't forget to add Authorization header with the Bearer access token before using GraphQL_
