@@ -5,7 +5,9 @@
 
 ## Authentication
 
-Refer to [this page](https://github.com/nimblehq/nimble-survey-web/wiki/Authentication) for instructions.
+The application uses the gem [graphql](https://github.com/rmosolgo/graphql-ruby) for the GraphQL API implementation. 
+
+💡 Refer to [this page](https://github.com/nimblehq/nimble-survey-web/wiki/Authentication) for instructions on how to make authenticated API requests.
 
 ## Tips
 
