@@ -7,6 +7,6 @@ The API provides both REST and GraphQL endpoints.
 
 ## Documentation
 
-The API documentation can be found on [this shared Postman collection](https://documenter.getpostman.com/view/11835486/T1LJjTqj).
+The API documentation can be found on this publicly accessible [Postman collection](https://documenter.getpostman.com/view/11835486/T1LJjTqj).
 
 Browse the Wiki for further instructions on how to consume the API.
