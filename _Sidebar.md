@@ -10,6 +10,6 @@
 ## Infrastructure
 
 * [Hosting](https://github.com/nimblehq/nimble-survey-web/wiki/Hosting)
-* [Continuous Integration (CI)](https://github.com/nimblehq/nimble-survey-web/wiki/CI)
-* [Continuous Deployment (CD)](https://github.com/nimblehq/nimble-survey-web/wiki/CD)
+* [Continuous Integration (CI)](https://github.com/nimblehq/nimble-survey-web/wiki/Continuous-Integration-(CI))
+* [Continuous Deployment (CD)](https://github.com/nimblehq/nimble-survey-web/wiki/Continuous-Deployment-(CD))
 
