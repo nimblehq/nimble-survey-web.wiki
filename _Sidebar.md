@@ -4,11 +4,11 @@
 
 ## Architecture
 * [Authentication](https://github.com/nimblehq/nimble-survey-web/wiki/Authentication)
-* [REST API](https://github.com/nimblehq/nimble-survey-web/wiki/rest)
-* [GraphQL API](https://github.com/nimblehq/nimble-survey-web/wiki/graphql)
+* [REST API](https://github.com/nimblehq/nimble-survey-web/wiki/REST-API)
+* [GraphQL API](https://github.com/nimblehq/nimble-survey-web/wiki/GraphQL-API)
 
 ## Infrastructure
 
-* [Hosting](https://github.com/nimblehq/nimble-survey-web/wiki/hosting)
-* [Continuous Integration (CI)](https://github.com/nimblehq/nimble-survey-web/wiki/ci)
+* [Hosting](https://github.com/nimblehq/nimble-survey-web/wiki/Hosting)
+* [Continuous Integration (CI)](https://github.com/nimblehq/nimble-survey-web/wiki/CI)
 
