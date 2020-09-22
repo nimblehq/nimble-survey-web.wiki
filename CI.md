@@ -1,0 +1,1 @@
+The project relies entirely on [Github Actions](https://github.com/nimblehq/nimble-survey-web/actions) for all continuous integration (CI) needs via multiple workflows.
