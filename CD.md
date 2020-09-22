@@ -1,0 +1,1 @@
+The project relies entirely on [Github Actions](https://github.com/nimblehq/nimble-survey-web/actions) for all continuous deployments (CD) to both `staging` and `production` environments.
