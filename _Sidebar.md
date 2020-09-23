@@ -12,4 +12,4 @@
 * [Hosting](https://github.com/nimblehq/nimble-survey-web/wiki/Hosting)
 * [Continuous Integration (CI)](https://github.com/nimblehq/nimble-survey-web/wiki/Continuous-Integration-(CI))
 * [Continuous Deployment (CD)](https://github.com/nimblehq/nimble-survey-web/wiki/Continuous-Deployment-(CD))
-
+* [Mailer](https://github.com/nimblehq/nimble-survey-web/wiki/Mailer)
