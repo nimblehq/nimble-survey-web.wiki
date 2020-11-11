@@ -13,3 +13,12 @@
 
 The application follows the standard [JSON API spec](https://jsonapi.org/) v1.
 
+It's recommended for client applications to either use [a third-party or custom adapter](https://jsonapi.org/implementations/) to deserialize JSON API responses with ease. 
+
+### Android
+
+Refer to this list of adapters for [Android](https://jsonapi.org/implementations/#client-libraries-android).
+
+### iOS
+
+Refer to this list of adapters for [iOS](https://jsonapi.org/implementations/#client-libraries-ios).
