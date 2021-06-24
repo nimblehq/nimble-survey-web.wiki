@@ -1,7 +1,7 @@
 ## Environments
 
 - Production: `https://survey-api.nimblehq.co/graphql `
-- Staging: `https://nimble-survey-web-staging.herokuapp.com/graphql `
+- Staging: `https://survey-api-staging.nimblehq.co/graphql `
 
 ## Authentication
 
