@@ -7,6 +7,6 @@ The API provides both [REST](https://github.com/nimblehq/nimble-survey-web/wiki/
 
 ## Documentation
 
-The API documentation can be found on this publicly accessible [Postman collection](https://documenter.getpostman.com/view/11835486/T1LJjTqj).
+The API documentation can be found on this publicly accessible [Postman collection](https://documenter.getpostman.com/view/11835486/UVsPNPfU).
 
 Browse the Wiki for further instructions on how to consume the API.
