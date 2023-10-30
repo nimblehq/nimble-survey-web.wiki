@@ -15,6 +15,6 @@ Use the following links to access the web UI:
 
 ## User Authentication
 
-- Use the OAuth 2 application credentials to create a new account via the [Sign up endpoint](https://documenter.getpostman.com/view/11835486/UVsPNPfU#daa23571-75ab-4a34-b7e0-1e3f264e316f)
-- Use the OAuth 2 application credentials to sign in the newly created user via the [Sign in endpoint](https://documenter.getpostman.com/view/11835486/UVsPNPfU#5e3f9e18-3e0b-4c78-b71c-9b6daf905516)
+- Use the OAuth 2 application credentials to create a new account via the [Sign up endpoint](https://documenter.getpostman.com/view/11835486/UVsPNPfU#36fee165-afbe-4ab7-9b8b-7ad27276782b)
+- Use the OAuth 2 application credentials to sign in the newly created user via the [Sign in endpoint](https://documenter.getpostman.com/view/11835486/UVsPNPfU#77974979-334f-4518-8d32-a0c0d87f1c40)
 - The sign in response will include a user token required for all endpoints
